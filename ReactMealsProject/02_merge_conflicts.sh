@@ -34,7 +34,7 @@ git merge feature/cart # Try and merge feature/cart ---> main
 #   Accept Both Changes ---> (Can you always do this?)
 #   Compare Changes
 
-# Max (owner) chose a "hybrid" solution, taking Manuel's changes and his changes, by manually coding it all.
+# Max (owner) chose a "hybrid" solution, taking Manuel's changes and his changes, manually coding it all.
 # ... {cartIsShown && <Cart onClose={hideCartHandler} />}
 git add -A
 git commit -m "Merge cart feature"
